@@ -1,7 +1,6 @@
 # Retrofitting Gated Attention with Sink-Free Self-Distillation
 
-Course project for *Foundations of Large Language Models* (AI60213), Group 4:
-Kamarsu Srikar Prakash, Aarjav Desai, Purna Sai Anumandla, Aditya Sashikant Arakhrao.
+**Authors:** Kamarsu Srikar Prakash, Aarjav Desai, Purna Sai Anumandla, Aditya Sashikant Arakhrao
 
 [Qiu et al. (NeurIPS 2025)](https://arxiv.org/abs/2505.06708) add a sigmoid gate after attention and train
 models **from scratch**, which removes attention sinks. We ask whether the gate can be **retrofitted** into an

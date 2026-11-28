@@ -1,5 +1,5 @@
 # Only the code, the Kaggle notebooks and the results go to GitHub.
-# Everything else in this folder (slides, report, zips, course handouts) stays local.
+# Everything else in this folder (slides, report, zips, other documents) stays local.
 /*
 !/.gitignore
 !/README.md
