@@ -1,0 +1,18 @@
+{
+  "label": "base",
+  "model_id": "HuggingFaceTB/SmolLM2-360M",
+  "gate": "none",
+  "train_meta": {
+    "gate": "none"
+  },
+  "quick": false,
+  "quant": {
+    "fp16": 12.961278389293206,
+    "w8a8": 45.02667345021554,
+    "w6a6": 490190.8286394691,
+    "w4a16": 21.392803973111192
+  },
+  "eval_seconds": {
+    "quant": 40.6
+  }
+}

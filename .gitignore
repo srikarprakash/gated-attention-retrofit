@@ -1,0 +1,19 @@
+# Only the code, the Kaggle notebooks and the results go to GitHub.
+# Everything else in this folder (slides, report, zips, course handouts) stays local.
+/*
+!/.gitignore
+!/README.md
+!/code/
+!/gated_retrofit_kaggle.ipynb
+!/quant_rerun_kaggle.ipynb
+!/results/
+
+# results/*/code are snapshots of code/ taken on Kaggle; code/ is the source of truth
+/results/*/code/
+
+# Python and model files
+__pycache__/
+*.pyc
+*.pt
+*.bin
+*.safetensors

@@ -1,0 +1,5 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  20%|██        | 58/290 [00:00<00:00, 548.25it/s]Loading weights:  44%|████▍     | 129/290 [00:00<00:00, 606.45it/s]Loading weights:  66%|██████▌   | 190/290 [00:00<00:00, 539.00it/s]Loading weights:  84%|████████▍ | 245/290 [00:00<00:00, 539.90it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 548.06it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (304986 > 8192). Running this sequence through the model will result in indexing errors
+[eval] quant done in 42.3s: {"fp16": 13.090382082218909, "w8a8": 41.606493897952866, "w6a6": 746325.0258182808, "w4a16": 20.865084815174562}
+[eval] wrote /kaggle/working/quant/gateonly_sf.json

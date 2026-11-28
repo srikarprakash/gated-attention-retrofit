@@ -1,0 +1,10 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<00:36,  7.88it/s]Loading weights:  42%|████▏     | 121/290 [00:00<00:00, 612.48it/s]Loading weights:  66%|██████▌   | 190/290 [00:00<00:00, 641.08it/s]Loading weights:  89%|████████▊ | 257/290 [00:00<00:00, 640.68it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 600.33it/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (304986 > 8192). Running this sequence through the model will result in indexing errors
+[eval] ppl done in 63.8s: 12.933765045254827
+[eval] sinks done in 0.8s: {"first_token_attn_per_layer": [0.009515435434877872, 0.008240765891969204, 0.01580856181681156, 0.008887546136975288, 0.5695756077766418, 0.6119030117988586, 0.5707838535308838, 0.46442604064941406, 0.5565721988677979, 0.6439114809036255, 0.6019712090492249, 0.563123345375061, 0.4928703308105469, 0
+[eval] massive done in 0.7s: {"max_abs_per_layer": [78.53370666503906, 143.666748046875, 131.70558166503906, 20561.087890625, 20577.685546875, 20580.796875, 20581.224609375, 20583.607421875, 20578.060546875, 20562.923828125, 20549.546875, 20528.40234375, 20494.37890625, 21249.48828125, 21265.7421875, 21256.5234375, 21267.382812
+[eval] streaming done in 29.2s: {"seq_len": 4096, "window": {"ppl_after_window": 694.8675132917092, "ppl_all": 560.3503760936176, "nll_curve": [3.108313798904419, 7.449427127838135, 6.502058982849121, 6.428554058074951, 5.841657638549805, 5.685883045196533, 6.263342380523682, 5.847670555114746, 5.886754035949707, 6.906332015991211
+[eval] quant done in 41.2s: {"fp16": 12.961278389293206, "w8a8": 45.266141682326854, "w6a6": 447087.4758590285, "w4a16": 12.961278389293206}
+[eval] zeroshot done in 61.5s: {"arc_easy": {"n": 1000, "acc": 0.702, "acc_norm": 0.697}, "hellaswag": {"n": 1000, "acc": 0.413, "acc_norm": 0.529}, "lambada": {"n": 1000, "acc": 0.524}}
+[eval] wrote /kaggle/working/runs/base/results.json

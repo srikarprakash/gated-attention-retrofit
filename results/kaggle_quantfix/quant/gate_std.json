@@ -1,0 +1,56 @@
+{
+  "label": "gate_std",
+  "model_id": "HuggingFaceTB/SmolLM2-360M",
+  "gate": "elementwise",
+  "train_meta": {
+    "model_id": "HuggingFaceTB/SmolLM2-360M",
+    "gate": "elementwise",
+    "init_bias": 3.0,
+    "label": "gate_std",
+    "args": {
+      "model": "HuggingFaceTB/SmolLM2-360M",
+      "out": "/kaggle/working/runs/gate_std",
+      "gate": "elementwise",
+      "init_bias": 3.0,
+      "sinkfree_prob": 0.0,
+      "windows": "128,256,512",
+      "teacher_sinks": 4,
+      "tokens": 15000000.0,
+      "seq_len": 1024,
+      "micro_bs": 2,
+      "accum": 8,
+      "lr": 3e-05,
+      "gate_lr": 0.002,
+      "freeze_base": false,
+      "weight_decay": 0.0,
+      "warmup": 100,
+      "ce_weight": 0.5,
+      "no_grad_ckpt": false,
+      "train_embeddings": false,
+      "data": "fineweb",
+      "seed": 0,
+      "device": null,
+      "log_every": 10,
+      "max_minutes": 230.0,
+      "eval_after": true,
+      "eval_quick": false,
+      "label": null
+    },
+    "trainable_params": 344157120,
+    "gate_params": 29521920,
+    "total_steps": 915,
+    "tokens_per_step": 16384,
+    "stopped_early_at_step": 859,
+    "train_minutes": 230.25400590499243
+  },
+  "quick": false,
+  "quant": {
+    "fp16": 12.987509506777261,
+    "w8a8": 45.05396072222154,
+    "w6a6": 441602.92242792336,
+    "w4a16": 21.435548928440557
+  },
+  "eval_seconds": {
+    "quant": 42.1
+  }
+}

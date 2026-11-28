@@ -1,0 +1,8 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  23%|██▎       | 66/290 [00:00<00:00, 645.65it/s]Loading weights:  45%|████▌     | 131/290 [00:00<00:00, 409.54it/s]Loading weights:  61%|██████    | 177/290 [00:00<00:00, 406.17it/s]Loading weights:  76%|███████▌  | 221/290 [00:00<00:00, 395.32it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 461.65it/s]
+Generating test split:   0%|          | 0/4358 [00:00<?, ? examples/s]Generating test split:  23%|██▎       | 1000/4358 [00:00<00:00, 6773.16 examples/s]Generating test split: 100%|██████████| 4358/4358 [00:00<00:00, 28750.07 examples/s]
+Generating train split:   0%|          | 0/36718 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 36718/36718 [00:00<00:00, 640314.22 examples/s]
+Generating validation split:   0%|          | 0/3760 [00:00<?, ? examples/s]Generating validation split: 100%|██████████| 3760/3760 [00:00<00:00, 539959.02 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (304986 > 8192). Running this sequence through the model will result in indexing errors
+[eval] quant done in 39.9s: {"fp16": 12.981627076700605, "w8a8": 44.98695556797891, "w6a6": 497950.6613442087, "w4a16": 20.688454419787526}
+[eval] wrote /kaggle/working/quant/nogate_sf.json
